@@ -1,0 +1,74 @@
+AryaHub Offline Reader — Third-Party Notices
+Application © 2026 Arya Azizi | AryaHub — https://aryahub.ir (see COPYRIGHT.txt)
+Versions below are those verified in the Linux packaging environment (see docs/testing.md); the Windows build may resolve different
+versions because requirements.txt uses lower bounds. Regenerate with `pip-licenses` from the actual build venv before each release.
+
+Package:   Kokoro-82M (voice model; ONNX export v1.0)
+Version:   v1.0
+License:   Apache-2.0
+Copyright: © hexgrad and contributors
+Source:    https://huggingface.co/hexgrad/Kokoro-82M  (ONNX files: https://github.com/thewh1teagle/kokoro-onnx/releases)
+
+Package:   kokoro-onnx
+Version:   0.6.1
+License:   MIT (per upstream repository — verify in the installed package)
+Copyright: © thewh1teagle and contributors
+Source:    https://github.com/thewh1teagle/kokoro-onnx
+
+Package:   onnxruntime
+Version:   1.31.0
+License:   MIT
+Copyright: © Microsoft Corporation
+Source:    https://github.com/microsoft/onnxruntime
+
+Package:   phonemizer
+Version:   3.6.0
+License:   GPL-3.0-or-later   (!! see LICENSING.md)
+Copyright: © Mathieu Bernard and contributors
+Source:    https://github.com/bootphon/phonemizer
+
+Package:   espeak-ng (shared library bundled by espeakng-loader 0.2.4)
+Version:   as bundled by espeakng-loader
+License:   GPL-3.0-or-later   (!! see LICENSING.md)
+Copyright: © espeak-ng authors
+Source:    https://github.com/espeak-ng/espeak-ng
+
+Package:   PySide6-Essentials / shiboken6 (Qt for Python, Qt 6)
+Version:   6.12.0
+License:   LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0 (used under LGPL-3.0, dynamically linked)
+Copyright: © The Qt Company Ltd. and contributors
+Source:    https://doc.qt.io/qtforpython-6/  /  https://code.qt.io
+
+Package:   NumPy
+Version:   2.5.4
+License:   BSD-3-Clause (plus bundled 0BSD/MIT/Zlib/CC0 components)
+Copyright: © NumPy Developers
+Source:    https://github.com/numpy/numpy
+
+Package:   sounddevice (+ PortAudio binaries on Windows)
+Version:   0.5.6
+License:   MIT (sounddevice); PortAudio: MIT-style license
+Copyright: © Matthias Geier; © Ross Bencina, Phil Burk (PortAudio)
+Source:    https://github.com/spatialaudio/python-sounddevice  /  http://www.portaudio.com
+
+Package:   PyInstaller (build tool; bootloader is GPL-2.0 with a linking exception permitting any-license use)
+Version:   6.22.3 (packaging environment)
+License:   GPL-2.0-or-later with bootloader exception
+Copyright: © PyInstaller Development Team
+Source:    https://github.com/pyinstaller/pyinstaller
+
+Package:   Pillow (build-time icon generation only; not shipped)
+License:   MIT-CMU (HPND)
+Copyright: © Jeffrey A. Clark and contributors
+Source:    https://github.com/python-pillow/Pillow
+
+Other transitive packages bundled by PyInstaller (e.g. language-tags, segments, csvw, joblib, attrs, babel, dlinfo,
+rdflib, isodate, colorlog): permissive licenses (MIT/BSD/Apache-2.0) — confirm exact list/versions with pip-licenses.
+
+Optional font (not shipped by default): Vazirmatn — SIL Open Font License 1.1, © Saber Rastikerdar.
+
+Package:   pytest (development only; not shipped)
+Version:   9.2.0 (packaging environment)
+License:   MIT
+Copyright: © Holger Krekel and pytest-dev team
+Source:    https://github.com/pytest-dev/pytest

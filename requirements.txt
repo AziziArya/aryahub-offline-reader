@@ -1,0 +1,7 @@
+# AryaHub Offline Reader — runtime dependencies (Python 3.10–3.12). Loose bounds so pip picks working wheels.
+PySide6-Essentials>=6.6
+kokoro-onnx>=0.4
+onnxruntime>=1.18
+numpy>=1.26
+sounddevice>=0.4.6
+# transitive but critical (pulled in by kokoro-onnx): phonemizer (GPL-3.0+), espeakng-loader — see LICENSING.md

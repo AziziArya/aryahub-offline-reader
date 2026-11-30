@@ -1,0 +1,12 @@
+AryaHub Offline Reader
+© 2026 آریا عزیزی | AryaHub — All Rights Reserved.
+© ۱۴۰۵ آریا عزیزی | AryaHub — تمامی حقوق محفوظ است.
+https://aryahub.ir
+
+The following are the original work of Arya Azizi (AryaHub): the application source code, user
+interface, branding, icons and assets created for this product, and the architecture/integration.
+
+This notice does NOT claim ownership of third-party software or models. The TTS model (Kokoro-82M),
+ONNX Runtime, Qt/PySide6, espeak-ng, phonemizer, NumPy, PortAudio/sounddevice and other components remain
+the property of their respective authors and are licensed under their own terms —
+see THIRD_PARTY_NOTICES.txt and LICENSING.md (important: some bundled components are GPL-3.0).

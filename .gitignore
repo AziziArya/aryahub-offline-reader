@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# Build outputs
+build/
+dist/
+release/
+*.spec.bak
+
+# Large model artifacts (fetch with tools/fetch_models.py). MANIFEST.json is kept for integrity checks.
+models/kokoro/*.onnx
+models/kokoro/*.bin
+models/kokoro/*.tmp
+
+# Runtime data / logs (these live in %APPDATA% / %LOCALAPPDATA% normally)
+logs/
+*.log
+selftest.json
+
+# Local secrets / environment (the app needs none, kept as a safeguard)
+.env
+.env.*
+*.pem
+*.key
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

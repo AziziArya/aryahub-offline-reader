@@ -1,0 +1,9 @@
+{
+  "_meta": {
+    "product": "AryaHub Offline Reader",
+    "author": "Arya Azizi (آریا عزیزی) | AryaHub",
+    "website": "https://aryahub.ir",
+    "copyright": "© 2026 Arya Azizi | AryaHub — All Rights Reserved."
+  },
+  "defaults": { "hotkey_read": "Ctrl+Shift+Space", "voice": "af_heart", "speed": 1.0, "theme": "dark", "device": "auto" }
+}

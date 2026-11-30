@@ -1,0 +1,5 @@
+# Optional GPU build. Install INSTEAD of the CPU onnxruntime:
+#   pip uninstall -y onnxruntime && pip install -r requirements-gpu.txt
+# NVIDIA CUDA:       onnxruntime-gpu       (needs CUDA/cuDNN installed)
+# Any Windows GPU:   onnxruntime-directml  (DirectX 12 — no extra drivers)
+onnxruntime-directml==1.31.0
