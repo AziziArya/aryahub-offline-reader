@@ -1,4 +1,26 @@
-# AryaHub Offline Reader
+<div align="center">
+
+# 🔊 AryaHub Offline Reader
+
+**Select English text in any app, press a global hotkey, and hear it** — read aloud by a local neural TTS model,
+with nothing sent to online services.
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Qt](https://img.shields.io/badge/Qt-PySide6-41CD52?logo=qt&logoColor=white)
+![ONNX](https://img.shields.io/badge/ONNX-Runtime-005CED?logo=onnx&logoColor=white)
+
+<img src="docs/social-preview.png" alt="AryaHub Offline Reader — overview" width="760">
+
+</div>
+
+## ✨ At a glance
+
+| | |
+|---|---|
+| **What** | Windows app that reads selected text aloud with Kokoro-82M (ONNX), fully offline |
+| **How** | global hotkey → grab selection → chunk text → local TTS → playback |
+| **UI** | English / Persian (RTL), light and dark themes, tray icon |
+| **Licensing** | see LICENSE and LICENSING.md before distributing builds |
 
 A Windows desktop app that reads **selected English text aloud with a local neural text-to-speech model**.
 Select text in any application (e.g. a PDF in Chrome, Edge or Acrobat), press a global hotkey, and it is spoken —
@@ -136,3 +158,7 @@ Credits: Kokoro-82M (hexgrad), kokoro-onnx (thewh1teagle), ONNX Runtime (Microso
 برنامه‌ی ویندوزی که متن انگلیسی انتخاب‌شده در هر برنامه (مثلاً PDF) را با یک میانبر سراسری و با مدل TTS محلی
 (Kokoro-82M روی ONNX) می‌خواند؛ متن به هیچ سرویس آنلاینی ارسال نمی‌شود. اجرای سریع: `setup.bat` و سپس `run.bat`.
 **پیش از توزیع EXE حتماً `LICENSING.md` (بخش GPL) را بخوانید.**
+
+---
+
+**Arya Azizi** — AI & ML engineer · [aryahub.ir](https://aryahub.ir) · [GitHub](https://github.com/AziziArya) — if this project is useful to you, a ⭐ helps others find it.
